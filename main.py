@@ -5,7 +5,10 @@ import os
 from pathlib import Path
 
 
-LINE = "The printer saw 'FINAL_v7_REAL' in the filename, panicked, and entered witness protection as 'Offline'."
+LINE = (
+    "It printed 200 lunch menus flawlessly, then saw my one-page layoff "
+    "appeal, due in five minutes, and entered witness protection as 'Offline'."
+)
 
 
 def main() -> None:
